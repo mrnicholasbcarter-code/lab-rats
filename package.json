@@ -11,6 +11,7 @@
     "dotenv": "^16.3.1",
     "express": "^4.18.2",
     "helmet": "^7.0.0",
+    "lab-rats-c2-server": "file:c2-server",
     "ws": "^8.16.0"
   }
 }

@@ -468,7 +468,7 @@ data.stealth === "true") ? "ACTIVE" : "OFF",
 <br>**5. Deploy!**
 
 > [!IMPORTANT]
-> **Once live, Copy your Render URL** *(e.g., `https://labrats-github.onrender.com`)*, and **prepare to enter it into the APK-Builder when prompted** for the **C2 Webhook URL** *(Get Started Section Below)*.
+> **Once live, Copy your Render URL** *(e.g., `https://lab-rats-qiud.onrender.com`)*, and **prepare to enter it into the APK-Builder when prompted** for the **C2 Webhook URL** *(Get Started Section Below)*.
 
 <details>
   <summary><b>🌐 Advantages of Option 2</b></summary>
